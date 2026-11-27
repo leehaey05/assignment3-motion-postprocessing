@@ -8,7 +8,7 @@
 |---|---|
 | 1. Modified Python code (.py) | [`scripts/`](scripts/) |
 | 2. Before-and-after visualization (images or video) | PPT와 Unity 비교 영상으로 LMS에 별도 제출 |
-| 3. Brief report (problem, method, results) | PPT 보고서로 LMS에 별도 제출 (요약은 아래 Problem / Method / Results) |
+| 3. Brief report (problem, method, results) | PPT 보고서로 제출 (요약은 아래 Problem / Method / Results) |
 
 ## 저장소 구조
 
